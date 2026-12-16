@@ -1,0 +1,33 @@
+name: publicar-instagram
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+jobs:
+  rodar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Publicar o que passou da hora
+        env:
+          META_TOKEN_PAGINA: ${{ secrets.META_TOKEN_PAGINA }}
+          IG_ID: ${{ secrets.IG_ID }}
+          PUBLICADOR_ESTADO: publicador/estado.json
+          PUBLICADOR_LOG: publicador/publicador.log
+          PUBLICADOR_LEGENDAS: legendas
+        run: node publicador/publicar.mjs rodar
+      - name: Guardar o estado
+        run: |
+          git config user.name "auvora-publicador"
+          git config user.email "actions@users.noreply.github.com"
+          git add publicador/estado.json publicador/publicador.log 2>/dev/null || true
+          git diff --cached --quiet || (git commit -q -m "estado do publicador" && git push -q)
