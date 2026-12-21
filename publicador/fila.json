@@ -17,17 +17,13 @@
     ]
   },
   {
-    "id": "c2026-12-25",
+    "id": "r04",
     "quando": "2026-12-25T19:00:00-03:00",
-    "tipo": "carrossel",
-    "pasta": "ciclos/2026-12-24/2026-12-25",
-    "laminas": [
-      "01.jpg",
-      "02.jpg",
-      "03.jpg",
-      "04.jpg",
-      "05.jpg",
-      "06.jpg"
+    "tipo": "reels",
+    "pasta": "reels/04-evidencia",
+    "arquivos": [
+      "r04-reel-2bc1c71495d2a4a0.mp4",
+      "r04-capa-107c189e7e73828f.jpg"
     ],
     "colaboradores": [
       "atriumholding"
@@ -51,17 +47,13 @@
     ]
   },
   {
-    "id": "c2026-12-27",
+    "id": "r05",
     "quando": "2026-12-27T19:00:00-03:00",
-    "tipo": "carrossel",
-    "pasta": "ciclos/2026-12-24/2026-12-27",
-    "laminas": [
-      "01.jpg",
-      "02.jpg",
-      "03.jpg",
-      "04.jpg",
-      "05.jpg",
-      "06.jpg"
+    "tipo": "reels",
+    "pasta": "reels/05-teto",
+    "arquivos": [
+      "r05-reel-89d9e290f65b2b6f.mp4",
+      "r05-capa-692fa9773dc5b10c.jpg"
     ],
     "colaboradores": [
       "atriumholding"
@@ -85,17 +77,13 @@
     ]
   },
   {
-    "id": "c2026-12-29",
+    "id": "r06",
     "quando": "2026-12-29T19:00:00-03:00",
-    "tipo": "carrossel",
-    "pasta": "ciclos/2026-12-24/2026-12-29",
-    "laminas": [
-      "01.jpg",
-      "02.jpg",
-      "03.jpg",
-      "04.jpg",
-      "05.jpg",
-      "06.jpg"
+    "tipo": "reels",
+    "pasta": "reels/06-custo",
+    "arquivos": [
+      "r06-reel-edb0642fceaece77.mp4",
+      "r06-capa-30d7bd62ded342e6.jpg"
     ],
     "colaboradores": [
       "atriumholding"
@@ -119,17 +107,13 @@
     ]
   },
   {
-    "id": "c2026-12-31",
+    "id": "r07",
     "quando": "2026-12-31T19:00:00-03:00",
-    "tipo": "carrossel",
-    "pasta": "ciclos/2026-12-24/2026-12-31",
-    "laminas": [
-      "01.jpg",
-      "02.jpg",
-      "03.jpg",
-      "04.jpg",
-      "05.jpg",
-      "06.jpg"
+    "tipo": "reels",
+    "pasta": "reels/07-perfil-2027",
+    "arquivos": [
+      "r07-reel-40f4eac5501b1cde.mp4",
+      "r07-capa-e0d647d1576fae59.jpg"
     ],
     "colaboradores": [
       "atriumholding"
@@ -153,17 +137,13 @@
     ]
   },
   {
-    "id": "c2027-01-02",
+    "id": "r08",
     "quando": "2027-01-02T19:00:00-03:00",
-    "tipo": "carrossel",
-    "pasta": "ciclos/2026-12-24/2027-01-02",
-    "laminas": [
-      "01.jpg",
-      "02.jpg",
-      "03.jpg",
-      "04.jpg",
-      "05.jpg",
-      "06.jpg"
+    "tipo": "reels",
+    "pasta": "reels/08-visita",
+    "arquivos": [
+      "r08-reel-1488c1d5ad364e73.mp4",
+      "r08-capa-605baf2c35ed74ec.jpg"
     ],
     "colaboradores": [
       "atriumholding"
