@@ -19,7 +19,7 @@ import { fileURLToPath } from "node:url";
 
 const AQUI = dirname(fileURLToPath(import.meta.url));
 const SOCIAL = join(AQUI, "..");
-const FILA = join(AQUI, "fila.json");
+const FILA = process.env.PUBLICADOR_FILA ?? join(AQUI, "fila.json");
 const ESTADO = process.env.PUBLICADOR_ESTADO ?? join(homedir(), ".config/auvora-meta/estado.json");
 const LOG = process.env.PUBLICADOR_LOG ?? join(homedir(), ".config/auvora-meta/publicador.log");
 const LEGENDAS = process.env.PUBLICADOR_LEGENDAS; // na nuvem: pasta com <id>.txt
