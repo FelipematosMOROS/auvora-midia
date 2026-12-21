@@ -1,5 +1,18 @@
 [
   {
+    "id": "r-a01",
+    "quando": "2026-12-21T12:00:00-03:00",
+    "tipo": "reels",
+    "pasta": "(sede) reels-estudio/auvora-01",
+    "arquivos": [
+      "r-a01-reel-895f419737156c86.mp4",
+      "r-a01-capa-b2fda75fe443ad44.jpg"
+    ],
+    "colaboradores": [
+      "atriumholding"
+    ]
+  },
+  {
     "id": "c2026-12-24",
     "quando": "2026-12-24T19:00:00-03:00",
     "tipo": "carrossel",

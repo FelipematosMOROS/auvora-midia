@@ -74,10 +74,11 @@ function preparar() {
   for (const item of fila) {
     const e = (estado[item.id] ??= {});
     if (e.urls) continue;
-    e.urls = item.laminas.map((f) => {
+    e.urls = (item.arquivos ?? item.laminas).map((f) => {
       const origem = join(SOCIAL, item.pasta, f);
       const sha = createHash("sha256").update(readFileSync(origem)).digest("hex").slice(0, 16);
-      const rel = `${item.quando.slice(0, 10)}/${item.id}-${f.replace(".jpg", "")}-${sha}.jpg`;
+      const ext = f.split(".").pop();
+      const rel = `${item.quando.slice(0, 10)}/${item.id}-${f.replace(/\.[^.]+$/, "")}-${sha}.${ext}`;
       mkdirSync(join(MIDIA, dirname(rel)), { recursive: true });
       copyFileSync(origem, join(MIDIA, rel));
       return `${RAW}/${rel}`;
@@ -107,6 +108,15 @@ async function esperarPronto(id) {
 
 async function criarContainer(item, urls) {
   const c = conta();
+  if (item.tipo === "reels") {
+    const legenda = readFileSync(LEGENDAS ? join(LEGENDAS, `${item.id}.txt`) : join(SOCIAL, item.pasta, "instagram.txt"), "utf8").trim();
+    const { id } = await api("POST", `${c.igId}/media`, {
+      media_type: "REELS", video_url: urls[0], ...(urls[1] ? { cover_url: urls[1] } : {}),
+      share_to_feed: "true", caption: legenda, collaborators: JSON.stringify(item.colaboradores ?? []),
+    });
+    for (let i = 0; i < 6; i++) { try { await esperarPronto(id); return id; } catch (e) { if (!/não ficou pronto/.test(e.message)) throw e; } }
+    throw new Error(`reels ${id}: não ficou pronto`);
+  }
   const filhos = [];
   for (const url of urls) {
     const { id } = await api("POST", `${c.igId}/media`, { image_url: url, is_carousel_item: "true" });
