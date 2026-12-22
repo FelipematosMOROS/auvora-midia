@@ -1,5 +1,7 @@
 A vista é linda, a rua é tranquila e o terreno da frente está vazio. Mas o que a prefeitura permite construir ali?
 
+Na AUVORA, cada dado do imóvel e da região mostra a fonte, a data e a confiança. O que não foi conferido não vira certeza.
+
 O entorno de hoje não é, necessariamente, o de amanhã. O zoneamento define o uso (residencial, comercial, misto), a altura máxima e a ocupação do lote. Um terreno vazio pode virar um prédio alto, uma loja ou um galpão, conforme a regra do município.
 
 Onde consultar:
