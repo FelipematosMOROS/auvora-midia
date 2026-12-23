@@ -1,7 +1,19 @@
 name: publicar-instagram
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    # Posts às 12:00 e 19:00 de Brasília (15:00 e 22:00 UTC). O GitHub atrasa os horários,
+    # então há várias entradas antes de cada post; a execução espera a hora exata (aguardar.mjs).
+    - cron: "13 10 * * *"
+    - cron: "41 11 * * *"
+    - cron: "17 13 * * *"
+    - cron: "37 14 * * *"
+    - cron: "23 15 * * *"
+    - cron: "11 17 * * *"
+    - cron: "43 18 * * *"
+    - cron: "19 20 * * *"
+    - cron: "37 21 * * *"
+    - cron: "23 22 * * *"
+    - cron: "47 23 * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -11,12 +23,18 @@ concurrency:
 jobs:
   rodar:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 340
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
+      - name: Esperar a hora do próximo post
+        run: node publicador/aguardar.mjs
+      - name: Atualizar a fila e o estado
+        run: git pull -q --ff-only origin main
       - name: Publicar o que passou da hora
         env:
           META_TOKEN_PAGINA: ${{ secrets.META_TOKEN_PAGINA }}
@@ -30,4 +48,4 @@ jobs:
           git config user.name "auvora-publicador"
           git config user.email "actions@users.noreply.github.com"
           git add publicador/estado.json publicador/publicador.log 2>/dev/null || true
-          git diff --cached --quiet || (git commit -q -m "estado do publicador" && git push -q)
+          git diff --cached --quiet || (git commit -q -m "estado do publicador" && for i in 1 2 3; do git pull -q --rebase origin main && git push -q && exit 0; sleep 5; done; exit 1)

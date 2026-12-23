@@ -1,5 +1,7 @@
 Todo mundo calcula a compra. Pouca gente calcula a saída.
 
+Na AUVORA, a simulação já desconta a corretagem e o imposto sobre o ganho na venda, antes de você comprar.
+
 Quando um imóvel é vendido, o resultado não é só o preço menos o que foi pago. Entram corretagem, escritura e, em geral, o imposto sobre o ganho de capital quando o valor de venda supera o custo do imóvel.
 
 Alguns cuidados:
