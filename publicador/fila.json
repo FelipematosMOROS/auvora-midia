@@ -381,5 +381,18 @@
     "colaboradores": [
       "atriumholding"
     ]
+  },
+  {
+    "id": "r19",
+    "quando": "2027-01-14T19:00:00-03:00",
+    "tipo": "reels",
+    "pasta": "reels/19-plano-b",
+    "arquivos": [
+      "r19-reel-743e1fc8ac26661d.mp4",
+      "r19-capa-e9e041600983223b.jpg"
+    ],
+    "colaboradores": [
+      "atriumholding"
+    ]
   }
 ]
