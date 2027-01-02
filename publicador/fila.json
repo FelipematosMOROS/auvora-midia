@@ -413,6 +413,19 @@
     ]
   },
   {
+    "id": "r20",
+    "quando": "2027-01-16T19:00:00-03:00",
+    "tipo": "reels",
+    "pasta": "reels/20-escreva",
+    "arquivos": [
+      "r20-reel-7f46fc8b43778def.mp4",
+      "r20-capa-81946e3d616bcf7f.jpg"
+    ],
+    "colaboradores": [
+      "atriumholding"
+    ]
+  },
+  {
     "id": "c2027-01-17",
     "quando": "2027-01-17T19:00:00-03:00",
     "tipo": "carrossel",
@@ -424,6 +437,19 @@
       "04.jpg",
       "05.jpg",
       "06.jpg"
+    ],
+    "colaboradores": [
+      "atriumholding"
+    ]
+  },
+  {
+    "id": "r21",
+    "quando": "2027-01-18T19:00:00-03:00",
+    "tipo": "reels",
+    "pasta": "reels/21-juros",
+    "arquivos": [
+      "r21-reel-f38891218c9faf44.mp4",
+      "r21-capa-636724ff3dc1dfe6.jpg"
     ],
     "colaboradores": [
       "atriumholding"
@@ -447,6 +473,19 @@
     ]
   },
   {
+    "id": "r22",
+    "quando": "2027-01-20T19:00:00-03:00",
+    "tipo": "reels",
+    "pasta": "reels/22-contraproposta",
+    "arquivos": [
+      "r22-reel-03259612e9176e41.mp4",
+      "r22-capa-38bcf33b25a8b5b2.jpg"
+    ],
+    "colaboradores": [
+      "atriumholding"
+    ]
+  },
+  {
     "id": "c2027-01-21",
     "quando": "2027-01-21T19:00:00-03:00",
     "tipo": "carrossel",
@@ -458,6 +497,19 @@
       "04.jpg",
       "05.jpg",
       "06.jpg"
+    ],
+    "colaboradores": [
+      "atriumholding"
+    ]
+  },
+  {
+    "id": "r23",
+    "quando": "2027-01-22T19:00:00-03:00",
+    "tipo": "reels",
+    "pasta": "reels/23-confirmado",
+    "arquivos": [
+      "r23-reel-ab7ce2ad3913385c.mp4",
+      "r23-capa-ff208774877d0d20.jpg"
     ],
     "colaboradores": [
       "atriumholding"
